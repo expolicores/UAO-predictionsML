@@ -1,0 +1,6 @@
+Desplegada en V0 by Vercel: https://v0-uao-stats.vercel.app/
+
+
+repo para despliegue local con todos los cambios
+
+https://github.com/andresfelipeescallonportilla/uao-stats
